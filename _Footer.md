@@ -1,1 +1,1 @@
-yes
+Invite the bot here: https://top.gg/bot/728554557604364289/
